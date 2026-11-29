@@ -1,3 +1,4 @@
+
 package com.campusfind.web;
 
 import org.springframework.context.annotation.Configuration;
@@ -6,10 +7,19 @@ import org.springframework.web.servlet.config.annotation.WebMvcConfigurer;
 
 @Configuration
 public class WebConfig implements WebMvcConfigurer {
-    @Override public void addCorsMappings(CorsRegistry registry) {
+
+    @Override
+    public void addCorsMappings(CorsRegistry registry) {
         registry.addMapping("/api/**")
-                .allowedOrigins("https://campusfind-kappa.vercel.app", "http://localhost:5173", "http://127.0.0.1:5173")
-                .allowedMethods("GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS")
+                .allowedOrigins(
+                        "https://campus-find-final.vercel.app",
+                        "http://localhost:5173",
+                        "http://127.0.0.1:5173"
+                )
+                .allowedMethods(
+                        "GET", "POST", "PUT", "PATCH",
+                        "DELETE", "OPTIONS"
+                )
                 .allowedHeaders("Authorization", "Content-Type")
                 .allowCredentials(false)
                 .maxAge(3600);
