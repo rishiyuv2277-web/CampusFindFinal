@@ -1,4 +1,4 @@
-const BASE=import.meta.env.VITE_API_BASE_URL||"http://localhost:8080/api";
+const BASE = import.meta.env.VITE_API_BASE_URL || "https://campusfindfinal-production.up.railway.app/api";
 const KEY="campusfind_token";
 export const getToken=()=>localStorage.getItem(KEY);
 export const clearToken=()=>localStorage.removeItem(KEY);
