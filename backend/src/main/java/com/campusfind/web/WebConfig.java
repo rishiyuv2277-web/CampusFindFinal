@@ -13,6 +13,7 @@ public class WebConfig implements WebMvcConfigurer {
         registry.addMapping("/api/**")
                 .allowedOrigins(
                         "https://campus-find-final.vercel.app",
+                        "https://campusfind-portal.vercel.app",
                         "http://localhost:5173",
                         "http://127.0.0.1:5173"
                 )
